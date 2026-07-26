@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-50: #F3F6F5;
+  --color-emerald-100: #E9EFEF;
+  --color-emerald-200: #D6E3E1;
+  --color-emerald-300: #C2D5D2;
+  --color-emerald-400: #9CB8B3;
+  --color-emerald-500: #71938E;
+  --color-emerald-600: #547470;
+  --color-emerald-700: #1E3331;
+  --color-emerald-800: #2C4A47;
+  --color-emerald-900: #1C302E;
+  --color-emerald-950: #111E1D;
+
+  --color-amber-400: #D4B26F;
+  --color-amber-500: #C5A059;
+  --color-amber-600: #B38E46;
+  --color-amber-700: #9F7C36;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #F3F6F5;
+  color: #2C4A47;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, a, input, select {
+  touch-action: manipulation;
+}
+
+/* Custom momentum scrolling for mobile overflow elements */
+.smooth-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Custom editorial styles */
+.editorial-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #2C4A47;
+}
+
+.editorial-caps {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
